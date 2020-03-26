@@ -7,7 +7,7 @@ This document is still work in progress, so please bear that in mind.
 
 So you have built yourself a little shack and/or a huge base and people are starting to get annoying. They steal your stuff, move things around, and generally have other plans than you do. That's where this claiming system comes in. Through the aid of Land Markers you can protect your precious creations and control who can do what.
 
-## Land Marker
+## Introducing the Land Marker
 To claim the masterpiece of land you consider home, one uses a Land Marker (LM). They can be placed in any unclaimed area and will by default protect an area of 5 by 5 blocks around the marker.
 
 You craft a marker like this.
