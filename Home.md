@@ -18,6 +18,10 @@ After you have crafted the Land Marker you can place it in the land you want to 
 ## Adding people to your claims
 To add people to your claims go to your marker and right click it.
 The following menu will appear, make sure to click **Team**.
+![](https://i.imgur.com/uAuK1Kk.png)
+After having clicked the button you will be lead to the teams menu.
+Teams Menu:
+![](https://i.imgur.com/KU0tLJn.png)
 
 ## Ethereal Fuel
 This is used for expanding the area of your marker.
