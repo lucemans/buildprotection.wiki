@@ -13,7 +13,11 @@ To claim the masterpiece of land you consider home, one uses a Land Marker (LM).
 You craft a marker like this.
 ![](https://i.imgur.com/qjBWgOD.png)
 
-To get started
+After you have crafted the Land Marker you can place it in the land you want to claim.
+
+## Adding people to your claims
+To add people to your claims go to your marker and right click it.
+The following menu will appear, make sure to click **Team**.
 
 ## Ethereal Fuel
 This is used for expanding the area of your marker.
