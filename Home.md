@@ -20,11 +20,11 @@ To add people to your claims go to your marker and right click it.
 The following menu will appear, make sure to click **Team**.
 ![](https://i.imgur.com/uAuK1Kk.png)
 After having clicked the button you will be lead to the teams menu.
-Teams Menu:
+Teams Menu:  
 ![](https://i.imgur.com/KU0tLJn.png)
 
 ## Ethereal Fuel
-This is used for expanding the area of your marker.
+This is used for expanding the area of your marker.  
 ![](https://i.imgur.com/3qsDEcA.png)
 
 ![](https://i.imgur.com/ufcn16e.png)
